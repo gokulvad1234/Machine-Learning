@@ -1,0 +1,11 @@
+StudentID,Gender,Department,City,Age,Marks
+1,Male,CSE,Bangalore,20,85
+2,Female,ECE,Chennai,21,78
+3,Male,MECH,Hyderabad,22,90
+4,Female,CSE,Delhi,20,88
+5,Male,ECE,Mumbai,23,76
+6,Female,MECH,Bangalore,21,92
+7,Male,CSE,Chennai,22,81
+8,Female,ECE,Delhi,20,79
+9,Male,MECH,Mumbai,23,95
+10,Female,CSE,Hyderabad,21,87

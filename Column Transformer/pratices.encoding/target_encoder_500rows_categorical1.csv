@@ -1,0 +1,501 @@
+City,Property_Type,Area,Furnishing,Builder,Purchased
+Salem,Independent House,North,Semi-Furnished,ABC Builders,No
+Coimbatore,Villa,West,Furnished,ABC Builders,No
+Chennai,Villa,West,Unfurnished,ABC Builders,No
+Madurai,Independent House,South,Unfurnished,ABC Builders,No
+Chennai,Apartment,North,Unfurnished,ABC Builders,No
+Salem,Villa,North,Unfurnished,SK Builders,No
+Coimbatore,Independent House,South,Semi-Furnished,SK Builders,Yes
+Coimbatore,Villa,North,Semi-Furnished,ABC Builders,Yes
+Madurai,Apartment,East,Unfurnished,RK Builders,Yes
+Madurai,Villa,West,Unfurnished,RK Builders,Yes
+Coimbatore,Apartment,West,Semi-Furnished,SK Builders,No
+Trichy,Independent House,East,Furnished,RK Builders,Yes
+Salem,Independent House,West,Semi-Furnished,RK Builders,Yes
+Coimbatore,Apartment,East,Unfurnished,RK Builders,Yes
+Salem,Independent House,South,Furnished,SK Builders,Yes
+Coimbatore,Independent House,East,Unfurnished,Prime Homes,No
+Madurai,Independent House,North,Semi-Furnished,SK Builders,Yes
+Coimbatore,Apartment,West,Semi-Furnished,SK Builders,No
+Coimbatore,Villa,West,Semi-Furnished,ABC Builders,No
+Coimbatore,Independent House,North,Furnished,SK Builders,Yes
+Chennai,Independent House,East,Furnished,ABC Builders,Yes
+Chennai,Villa,North,Semi-Furnished,SK Builders,No
+Chennai,Independent House,South,Semi-Furnished,Prime Homes,Yes
+Salem,Apartment,East,Unfurnished,SK Builders,No
+Madurai,Villa,East,Semi-Furnished,RK Builders,Yes
+Chennai,Villa,West,Semi-Furnished,RK Builders,Yes
+Madurai,Apartment,East,Unfurnished,SK Builders,No
+Chennai,Apartment,North,Semi-Furnished,SK Builders,Yes
+Salem,Villa,West,Unfurnished,SK Builders,No
+Salem,Independent House,North,Semi-Furnished,Prime Homes,No
+Chennai,Independent House,East,Furnished,SK Builders,Yes
+Madurai,Apartment,North,Semi-Furnished,Prime Homes,Yes
+Coimbatore,Independent House,East,Furnished,ABC Builders,Yes
+Trichy,Apartment,West,Furnished,ABC Builders,No
+Salem,Villa,North,Furnished,RK Builders,Yes
+Coimbatore,Apartment,West,Semi-Furnished,RK Builders,Yes
+Madurai,Independent House,West,Semi-Furnished,ABC Builders,Yes
+Salem,Villa,South,Semi-Furnished,RK Builders,Yes
+Madurai,Independent House,North,Semi-Furnished,Prime Homes,No
+Trichy,Apartment,North,Unfurnished,ABC Builders,Yes
+Salem,Apartment,South,Unfurnished,SK Builders,No
+Madurai,Independent House,East,Semi-Furnished,Prime Homes,No
+Chennai,Villa,South,Unfurnished,RK Builders,Yes
+Trichy,Independent House,North,Semi-Furnished,ABC Builders,No
+Chennai,Villa,South,Furnished,Prime Homes,Yes
+Trichy,Independent House,West,Furnished,SK Builders,Yes
+Madurai,Villa,East,Unfurnished,ABC Builders,No
+Madurai,Apartment,North,Semi-Furnished,ABC Builders,Yes
+Chennai,Villa,North,Furnished,SK Builders,Yes
+Trichy,Villa,South,Furnished,RK Builders,Yes
+Salem,Apartment,North,Semi-Furnished,RK Builders,No
+Trichy,Villa,West,Semi-Furnished,ABC Builders,Yes
+Madurai,Apartment,North,Furnished,Prime Homes,No
+Coimbatore,Villa,East,Semi-Furnished,ABC Builders,Yes
+Madurai,Independent House,West,Furnished,Prime Homes,Yes
+Trichy,Independent House,West,Unfurnished,Prime Homes,No
+Salem,Independent House,South,Semi-Furnished,SK Builders,Yes
+Madurai,Apartment,East,Furnished,RK Builders,Yes
+Trichy,Independent House,East,Furnished,RK Builders,No
+Chennai,Villa,South,Semi-Furnished,Prime Homes,Yes
+Madurai,Apartment,North,Furnished,SK Builders,Yes
+Salem,Villa,North,Semi-Furnished,ABC Builders,Yes
+Chennai,Independent House,North,Semi-Furnished,Prime Homes,No
+Coimbatore,Apartment,North,Unfurnished,Prime Homes,Yes
+Trichy,Independent House,South,Furnished,SK Builders,Yes
+Madurai,Villa,North,Unfurnished,Prime Homes,Yes
+Salem,Apartment,North,Semi-Furnished,SK Builders,Yes
+Madurai,Villa,South,Furnished,SK Builders,No
+Chennai,Independent House,West,Semi-Furnished,Prime Homes,No
+Trichy,Villa,North,Semi-Furnished,Prime Homes,Yes
+Madurai,Villa,North,Unfurnished,RK Builders,Yes
+Chennai,Independent House,East,Unfurnished,SK Builders,Yes
+Salem,Villa,East,Semi-Furnished,RK Builders,Yes
+Trichy,Apartment,South,Semi-Furnished,ABC Builders,Yes
+Trichy,Villa,West,Unfurnished,SK Builders,Yes
+Madurai,Villa,West,Furnished,RK Builders,No
+Trichy,Independent House,East,Unfurnished,SK Builders,Yes
+Chennai,Independent House,East,Furnished,SK Builders,No
+Madurai,Independent House,East,Unfurnished,Prime Homes,Yes
+Coimbatore,Independent House,North,Furnished,RK Builders,Yes
+Salem,Villa,West,Furnished,ABC Builders,No
+Coimbatore,Independent House,East,Semi-Furnished,SK Builders,Yes
+Trichy,Apartment,East,Unfurnished,ABC Builders,No
+Chennai,Apartment,North,Semi-Furnished,SK Builders,No
+Coimbatore,Villa,South,Semi-Furnished,RK Builders,Yes
+Trichy,Villa,South,Furnished,RK Builders,No
+Chennai,Independent House,East,Semi-Furnished,SK Builders,No
+Trichy,Apartment,South,Unfurnished,RK Builders,Yes
+Chennai,Independent House,South,Semi-Furnished,SK Builders,Yes
+Madurai,Apartment,South,Semi-Furnished,Prime Homes,No
+Coimbatore,Apartment,East,Semi-Furnished,RK Builders,Yes
+Salem,Independent House,West,Furnished,Prime Homes,Yes
+Chennai,Apartment,North,Unfurnished,Prime Homes,Yes
+Chennai,Independent House,East,Unfurnished,Prime Homes,No
+Trichy,Independent House,East,Unfurnished,Prime Homes,Yes
+Chennai,Villa,West,Semi-Furnished,Prime Homes,No
+Madurai,Independent House,West,Furnished,RK Builders,No
+Salem,Independent House,North,Semi-Furnished,SK Builders,No
+Trichy,Independent House,West,Unfurnished,Prime Homes,Yes
+Coimbatore,Independent House,South,Semi-Furnished,ABC Builders,No
+Trichy,Villa,West,Semi-Furnished,ABC Builders,No
+Salem,Independent House,East,Unfurnished,ABC Builders,No
+Salem,Independent House,West,Semi-Furnished,SK Builders,Yes
+Trichy,Apartment,East,Semi-Furnished,RK Builders,No
+Salem,Villa,East,Semi-Furnished,SK Builders,No
+Trichy,Apartment,East,Unfurnished,ABC Builders,No
+Chennai,Villa,North,Unfurnished,RK Builders,Yes
+Salem,Independent House,South,Unfurnished,ABC Builders,No
+Madurai,Independent House,East,Furnished,SK Builders,Yes
+Madurai,Villa,North,Furnished,Prime Homes,No
+Trichy,Independent House,North,Furnished,Prime Homes,No
+Madurai,Independent House,South,Semi-Furnished,RK Builders,Yes
+Coimbatore,Villa,East,Unfurnished,SK Builders,No
+Trichy,Independent House,South,Unfurnished,ABC Builders,No
+Madurai,Villa,South,Semi-Furnished,SK Builders,Yes
+Salem,Independent House,West,Unfurnished,SK Builders,No
+Coimbatore,Independent House,South,Furnished,SK Builders,No
+Madurai,Villa,West,Furnished,ABC Builders,Yes
+Madurai,Apartment,North,Furnished,RK Builders,No
+Coimbatore,Apartment,South,Furnished,ABC Builders,Yes
+Salem,Independent House,North,Semi-Furnished,RK Builders,No
+Madurai,Apartment,South,Furnished,SK Builders,No
+Salem,Villa,West,Semi-Furnished,SK Builders,Yes
+Salem,Villa,West,Unfurnished,RK Builders,Yes
+Coimbatore,Independent House,East,Semi-Furnished,RK Builders,Yes
+Salem,Apartment,North,Furnished,ABC Builders,No
+Madurai,Villa,East,Furnished,RK Builders,Yes
+Salem,Apartment,North,Semi-Furnished,SK Builders,Yes
+Trichy,Villa,East,Furnished,ABC Builders,No
+Madurai,Apartment,North,Unfurnished,ABC Builders,Yes
+Chennai,Villa,North,Semi-Furnished,ABC Builders,Yes
+Chennai,Villa,South,Unfurnished,Prime Homes,Yes
+Coimbatore,Villa,East,Unfurnished,Prime Homes,No
+Salem,Apartment,North,Unfurnished,SK Builders,No
+Coimbatore,Independent House,North,Semi-Furnished,RK Builders,Yes
+Trichy,Villa,North,Unfurnished,Prime Homes,Yes
+Madurai,Apartment,North,Furnished,ABC Builders,Yes
+Coimbatore,Apartment,North,Unfurnished,ABC Builders,No
+Trichy,Villa,North,Semi-Furnished,ABC Builders,Yes
+Trichy,Apartment,West,Unfurnished,SK Builders,No
+Coimbatore,Apartment,East,Furnished,Prime Homes,No
+Chennai,Villa,North,Semi-Furnished,ABC Builders,No
+Madurai,Independent House,South,Semi-Furnished,RK Builders,Yes
+Madurai,Apartment,West,Furnished,SK Builders,No
+Madurai,Independent House,West,Unfurnished,RK Builders,Yes
+Salem,Independent House,West,Unfurnished,ABC Builders,No
+Salem,Apartment,East,Semi-Furnished,Prime Homes,Yes
+Coimbatore,Villa,South,Unfurnished,ABC Builders,Yes
+Madurai,Independent House,East,Semi-Furnished,Prime Homes,No
+Madurai,Villa,East,Unfurnished,ABC Builders,Yes
+Salem,Villa,East,Semi-Furnished,ABC Builders,No
+Madurai,Villa,West,Semi-Furnished,RK Builders,Yes
+Trichy,Apartment,South,Furnished,RK Builders,No
+Salem,Independent House,East,Semi-Furnished,Prime Homes,No
+Madurai,Villa,East,Unfurnished,SK Builders,Yes
+Salem,Villa,South,Unfurnished,SK Builders,Yes
+Salem,Villa,North,Furnished,Prime Homes,Yes
+Salem,Villa,North,Unfurnished,ABC Builders,Yes
+Salem,Independent House,South,Unfurnished,RK Builders,Yes
+Trichy,Villa,West,Unfurnished,Prime Homes,Yes
+Salem,Independent House,West,Furnished,RK Builders,No
+Madurai,Independent House,South,Semi-Furnished,ABC Builders,No
+Coimbatore,Apartment,North,Unfurnished,RK Builders,No
+Chennai,Villa,West,Furnished,Prime Homes,No
+Chennai,Apartment,East,Unfurnished,ABC Builders,Yes
+Madurai,Independent House,East,Unfurnished,Prime Homes,No
+Trichy,Independent House,West,Unfurnished,Prime Homes,No
+Madurai,Apartment,West,Unfurnished,SK Builders,Yes
+Madurai,Independent House,North,Semi-Furnished,ABC Builders,No
+Coimbatore,Villa,East,Unfurnished,ABC Builders,Yes
+Chennai,Apartment,West,Semi-Furnished,RK Builders,No
+Madurai,Independent House,West,Semi-Furnished,RK Builders,No
+Chennai,Villa,East,Furnished,RK Builders,Yes
+Chennai,Apartment,East,Semi-Furnished,SK Builders,No
+Coimbatore,Villa,East,Unfurnished,RK Builders,No
+Coimbatore,Villa,West,Furnished,RK Builders,No
+Coimbatore,Apartment,North,Furnished,SK Builders,Yes
+Salem,Independent House,North,Furnished,Prime Homes,Yes
+Coimbatore,Apartment,West,Unfurnished,SK Builders,Yes
+Chennai,Villa,North,Unfurnished,SK Builders,No
+Madurai,Apartment,North,Unfurnished,RK Builders,Yes
+Madurai,Independent House,East,Furnished,RK Builders,Yes
+Salem,Independent House,North,Semi-Furnished,ABC Builders,No
+Madurai,Independent House,West,Semi-Furnished,ABC Builders,No
+Chennai,Apartment,West,Unfurnished,SK Builders,Yes
+Trichy,Villa,West,Unfurnished,Prime Homes,No
+Trichy,Apartment,East,Semi-Furnished,ABC Builders,Yes
+Madurai,Independent House,East,Furnished,RK Builders,No
+Chennai,Apartment,East,Semi-Furnished,SK Builders,No
+Salem,Apartment,East,Furnished,RK Builders,Yes
+Trichy,Independent House,South,Semi-Furnished,Prime Homes,No
+Coimbatore,Independent House,East,Semi-Furnished,RK Builders,Yes
+Coimbatore,Villa,West,Furnished,Prime Homes,Yes
+Trichy,Apartment,West,Unfurnished,SK Builders,Yes
+Trichy,Villa,South,Unfurnished,SK Builders,No
+Trichy,Villa,West,Semi-Furnished,ABC Builders,Yes
+Salem,Independent House,East,Furnished,ABC Builders,Yes
+Trichy,Apartment,North,Furnished,SK Builders,No
+Coimbatore,Villa,North,Furnished,Prime Homes,Yes
+Chennai,Independent House,South,Semi-Furnished,Prime Homes,No
+Trichy,Independent House,West,Furnished,ABC Builders,No
+Madurai,Apartment,North,Semi-Furnished,SK Builders,Yes
+Madurai,Apartment,North,Unfurnished,ABC Builders,No
+Madurai,Apartment,East,Unfurnished,ABC Builders,No
+Chennai,Apartment,South,Semi-Furnished,Prime Homes,Yes
+Chennai,Independent House,East,Semi-Furnished,ABC Builders,No
+Chennai,Villa,South,Unfurnished,Prime Homes,No
+Chennai,Independent House,West,Unfurnished,RK Builders,No
+Madurai,Apartment,East,Unfurnished,SK Builders,Yes
+Trichy,Independent House,North,Furnished,SK Builders,Yes
+Coimbatore,Villa,North,Semi-Furnished,Prime Homes,No
+Coimbatore,Apartment,West,Unfurnished,ABC Builders,No
+Chennai,Independent House,East,Unfurnished,ABC Builders,No
+Coimbatore,Independent House,South,Furnished,ABC Builders,Yes
+Salem,Villa,East,Semi-Furnished,Prime Homes,Yes
+Salem,Villa,West,Semi-Furnished,ABC Builders,Yes
+Madurai,Villa,North,Unfurnished,ABC Builders,Yes
+Coimbatore,Independent House,North,Semi-Furnished,ABC Builders,No
+Trichy,Independent House,West,Semi-Furnished,Prime Homes,No
+Coimbatore,Independent House,West,Furnished,ABC Builders,No
+Chennai,Independent House,North,Furnished,ABC Builders,Yes
+Trichy,Independent House,East,Unfurnished,Prime Homes,No
+Coimbatore,Independent House,South,Unfurnished,SK Builders,Yes
+Trichy,Villa,South,Furnished,ABC Builders,No
+Coimbatore,Independent House,East,Semi-Furnished,ABC Builders,No
+Coimbatore,Villa,East,Semi-Furnished,Prime Homes,No
+Salem,Independent House,South,Furnished,Prime Homes,Yes
+Trichy,Apartment,West,Semi-Furnished,ABC Builders,Yes
+Coimbatore,Apartment,West,Unfurnished,SK Builders,No
+Salem,Apartment,South,Semi-Furnished,Prime Homes,Yes
+Coimbatore,Independent House,West,Semi-Furnished,RK Builders,Yes
+Coimbatore,Villa,West,Unfurnished,ABC Builders,No
+Madurai,Apartment,South,Furnished,RK Builders,No
+Chennai,Apartment,North,Furnished,RK Builders,No
+Trichy,Villa,South,Furnished,ABC Builders,No
+Chennai,Villa,West,Unfurnished,SK Builders,No
+Chennai,Independent House,South,Semi-Furnished,SK Builders,Yes
+Madurai,Independent House,South,Furnished,SK Builders,Yes
+Coimbatore,Independent House,North,Unfurnished,SK Builders,No
+Salem,Apartment,South,Unfurnished,ABC Builders,Yes
+Coimbatore,Villa,North,Unfurnished,ABC Builders,No
+Chennai,Independent House,North,Unfurnished,RK Builders,Yes
+Trichy,Apartment,North,Furnished,Prime Homes,No
+Madurai,Independent House,West,Furnished,SK Builders,No
+Trichy,Independent House,West,Unfurnished,RK Builders,Yes
+Coimbatore,Independent House,West,Furnished,RK Builders,No
+Madurai,Apartment,East,Unfurnished,Prime Homes,Yes
+Trichy,Apartment,East,Semi-Furnished,SK Builders,No
+Madurai,Villa,East,Semi-Furnished,Prime Homes,No
+Chennai,Apartment,South,Semi-Furnished,SK Builders,Yes
+Chennai,Independent House,South,Unfurnished,RK Builders,Yes
+Trichy,Apartment,West,Semi-Furnished,SK Builders,Yes
+Chennai,Apartment,North,Furnished,RK Builders,No
+Coimbatore,Independent House,South,Unfurnished,SK Builders,Yes
+Salem,Villa,South,Semi-Furnished,SK Builders,No
+Madurai,Independent House,South,Furnished,Prime Homes,Yes
+Madurai,Villa,East,Furnished,Prime Homes,Yes
+Coimbatore,Apartment,East,Unfurnished,ABC Builders,No
+Coimbatore,Villa,North,Furnished,Prime Homes,Yes
+Salem,Independent House,North,Furnished,RK Builders,Yes
+Salem,Independent House,West,Furnished,SK Builders,No
+Trichy,Apartment,East,Unfurnished,ABC Builders,Yes
+Salem,Independent House,West,Unfurnished,RK Builders,Yes
+Madurai,Apartment,South,Unfurnished,SK Builders,No
+Madurai,Independent House,West,Semi-Furnished,Prime Homes,No
+Chennai,Independent House,South,Furnished,ABC Builders,No
+Chennai,Villa,South,Semi-Furnished,Prime Homes,Yes
+Chennai,Apartment,North,Semi-Furnished,RK Builders,Yes
+Salem,Independent House,South,Unfurnished,RK Builders,No
+Salem,Apartment,East,Unfurnished,ABC Builders,No
+Chennai,Villa,North,Unfurnished,SK Builders,Yes
+Madurai,Villa,North,Unfurnished,ABC Builders,No
+Chennai,Villa,East,Semi-Furnished,Prime Homes,No
+Coimbatore,Apartment,West,Furnished,RK Builders,No
+Trichy,Independent House,East,Furnished,Prime Homes,Yes
+Trichy,Villa,West,Semi-Furnished,ABC Builders,Yes
+Chennai,Independent House,North,Furnished,Prime Homes,No
+Madurai,Independent House,North,Unfurnished,Prime Homes,Yes
+Coimbatore,Independent House,North,Unfurnished,RK Builders,No
+Trichy,Independent House,North,Furnished,Prime Homes,No
+Salem,Apartment,South,Unfurnished,ABC Builders,No
+Madurai,Independent House,West,Semi-Furnished,Prime Homes,No
+Trichy,Villa,North,Unfurnished,ABC Builders,Yes
+Madurai,Villa,East,Unfurnished,ABC Builders,Yes
+Salem,Villa,West,Furnished,SK Builders,No
+Trichy,Independent House,East,Furnished,SK Builders,Yes
+Madurai,Independent House,West,Furnished,Prime Homes,Yes
+Trichy,Apartment,East,Semi-Furnished,Prime Homes,Yes
+Chennai,Villa,East,Unfurnished,ABC Builders,Yes
+Madurai,Villa,South,Unfurnished,ABC Builders,No
+Salem,Apartment,South,Furnished,SK Builders,Yes
+Madurai,Villa,South,Furnished,Prime Homes,No
+Madurai,Independent House,East,Furnished,ABC Builders,Yes
+Coimbatore,Apartment,South,Semi-Furnished,ABC Builders,Yes
+Salem,Apartment,South,Furnished,SK Builders,Yes
+Coimbatore,Villa,South,Semi-Furnished,Prime Homes,No
+Coimbatore,Independent House,North,Furnished,SK Builders,Yes
+Trichy,Villa,West,Unfurnished,RK Builders,No
+Chennai,Villa,North,Furnished,RK Builders,No
+Madurai,Apartment,West,Furnished,RK Builders,No
+Trichy,Independent House,West,Unfurnished,RK Builders,Yes
+Madurai,Independent House,East,Unfurnished,RK Builders,No
+Madurai,Villa,North,Unfurnished,ABC Builders,No
+Coimbatore,Villa,South,Unfurnished,RK Builders,Yes
+Coimbatore,Villa,South,Semi-Furnished,RK Builders,Yes
+Chennai,Villa,North,Semi-Furnished,ABC Builders,No
+Coimbatore,Apartment,East,Semi-Furnished,Prime Homes,Yes
+Salem,Independent House,North,Semi-Furnished,ABC Builders,Yes
+Salem,Independent House,East,Semi-Furnished,Prime Homes,Yes
+Chennai,Independent House,South,Unfurnished,Prime Homes,No
+Madurai,Villa,West,Unfurnished,RK Builders,Yes
+Salem,Villa,South,Unfurnished,ABC Builders,Yes
+Salem,Apartment,West,Semi-Furnished,SK Builders,Yes
+Madurai,Independent House,East,Furnished,Prime Homes,No
+Coimbatore,Apartment,South,Furnished,Prime Homes,No
+Trichy,Villa,West,Semi-Furnished,ABC Builders,No
+Trichy,Independent House,East,Semi-Furnished,ABC Builders,No
+Chennai,Independent House,West,Furnished,SK Builders,No
+Coimbatore,Villa,South,Furnished,ABC Builders,Yes
+Salem,Villa,North,Furnished,SK Builders,Yes
+Chennai,Villa,North,Furnished,ABC Builders,Yes
+Chennai,Independent House,East,Semi-Furnished,ABC Builders,Yes
+Trichy,Apartment,West,Furnished,Prime Homes,No
+Trichy,Independent House,East,Furnished,SK Builders,Yes
+Coimbatore,Apartment,South,Unfurnished,RK Builders,Yes
+Madurai,Villa,West,Furnished,ABC Builders,Yes
+Trichy,Independent House,North,Furnished,SK Builders,Yes
+Salem,Villa,North,Furnished,Prime Homes,Yes
+Chennai,Villa,South,Furnished,ABC Builders,No
+Madurai,Apartment,North,Semi-Furnished,SK Builders,Yes
+Salem,Apartment,North,Furnished,ABC Builders,Yes
+Chennai,Independent House,South,Semi-Furnished,Prime Homes,No
+Salem,Independent House,North,Unfurnished,Prime Homes,Yes
+Madurai,Villa,East,Semi-Furnished,RK Builders,No
+Chennai,Villa,South,Semi-Furnished,Prime Homes,Yes
+Trichy,Independent House,North,Furnished,ABC Builders,No
+Madurai,Independent House,East,Semi-Furnished,Prime Homes,No
+Coimbatore,Villa,East,Semi-Furnished,RK Builders,No
+Trichy,Apartment,East,Furnished,Prime Homes,Yes
+Madurai,Independent House,South,Unfurnished,SK Builders,Yes
+Coimbatore,Independent House,South,Furnished,SK Builders,Yes
+Trichy,Villa,South,Semi-Furnished,Prime Homes,Yes
+Madurai,Villa,East,Furnished,RK Builders,Yes
+Trichy,Villa,West,Furnished,SK Builders,No
+Chennai,Independent House,South,Semi-Furnished,ABC Builders,Yes
+Salem,Independent House,East,Unfurnished,Prime Homes,No
+Trichy,Independent House,East,Semi-Furnished,ABC Builders,Yes
+Coimbatore,Apartment,East,Unfurnished,SK Builders,Yes
+Salem,Villa,East,Unfurnished,RK Builders,Yes
+Madurai,Apartment,South,Semi-Furnished,ABC Builders,Yes
+Chennai,Apartment,South,Semi-Furnished,Prime Homes,Yes
+Salem,Apartment,North,Semi-Furnished,RK Builders,No
+Trichy,Independent House,West,Furnished,Prime Homes,Yes
+Coimbatore,Apartment,East,Furnished,SK Builders,Yes
+Salem,Apartment,North,Furnished,RK Builders,No
+Salem,Apartment,East,Furnished,SK Builders,Yes
+Chennai,Villa,South,Unfurnished,Prime Homes,Yes
+Trichy,Independent House,North,Furnished,Prime Homes,No
+Trichy,Apartment,North,Semi-Furnished,RK Builders,No
+Salem,Villa,North,Unfurnished,Prime Homes,No
+Trichy,Villa,North,Semi-Furnished,Prime Homes,No
+Chennai,Villa,North,Unfurnished,Prime Homes,Yes
+Salem,Villa,South,Semi-Furnished,Prime Homes,No
+Madurai,Villa,West,Furnished,Prime Homes,Yes
+Madurai,Apartment,North,Semi-Furnished,RK Builders,Yes
+Madurai,Villa,West,Unfurnished,Prime Homes,No
+Salem,Villa,South,Semi-Furnished,ABC Builders,No
+Madurai,Independent House,South,Semi-Furnished,RK Builders,Yes
+Coimbatore,Independent House,South,Furnished,SK Builders,Yes
+Chennai,Apartment,West,Unfurnished,RK Builders,No
+Trichy,Apartment,West,Semi-Furnished,ABC Builders,No
+Trichy,Independent House,West,Furnished,Prime Homes,Yes
+Madurai,Villa,West,Furnished,Prime Homes,Yes
+Coimbatore,Villa,South,Furnished,SK Builders,No
+Chennai,Villa,East,Furnished,RK Builders,No
+Chennai,Independent House,South,Unfurnished,ABC Builders,No
+Salem,Independent House,South,Semi-Furnished,RK Builders,Yes
+Madurai,Villa,South,Furnished,Prime Homes,Yes
+Salem,Independent House,East,Furnished,RK Builders,No
+Coimbatore,Independent House,East,Furnished,Prime Homes,Yes
+Madurai,Independent House,South,Unfurnished,ABC Builders,No
+Chennai,Villa,West,Unfurnished,SK Builders,No
+Coimbatore,Independent House,West,Semi-Furnished,SK Builders,Yes
+Chennai,Independent House,North,Furnished,RK Builders,Yes
+Coimbatore,Villa,South,Semi-Furnished,RK Builders,Yes
+Trichy,Apartment,West,Semi-Furnished,RK Builders,No
+Madurai,Apartment,East,Furnished,ABC Builders,Yes
+Chennai,Independent House,South,Semi-Furnished,Prime Homes,No
+Madurai,Independent House,North,Semi-Furnished,ABC Builders,No
+Madurai,Villa,West,Semi-Furnished,ABC Builders,Yes
+Coimbatore,Independent House,West,Unfurnished,RK Builders,Yes
+Madurai,Apartment,East,Furnished,SK Builders,Yes
+Salem,Villa,South,Furnished,ABC Builders,No
+Chennai,Villa,South,Semi-Furnished,Prime Homes,No
+Coimbatore,Apartment,West,Semi-Furnished,RK Builders,No
+Madurai,Independent House,West,Semi-Furnished,Prime Homes,Yes
+Chennai,Villa,South,Semi-Furnished,SK Builders,No
+Chennai,Independent House,North,Unfurnished,Prime Homes,No
+Coimbatore,Independent House,East,Unfurnished,Prime Homes,No
+Madurai,Villa,West,Unfurnished,SK Builders,Yes
+Salem,Independent House,South,Unfurnished,SK Builders,Yes
+Madurai,Independent House,North,Semi-Furnished,RK Builders,Yes
+Madurai,Villa,East,Unfurnished,RK Builders,Yes
+Madurai,Apartment,East,Semi-Furnished,RK Builders,Yes
+Chennai,Villa,East,Unfurnished,SK Builders,Yes
+Chennai,Independent House,East,Semi-Furnished,SK Builders,No
+Chennai,Villa,North,Semi-Furnished,ABC Builders,No
+Salem,Apartment,South,Semi-Furnished,SK Builders,No
+Coimbatore,Villa,East,Furnished,SK Builders,Yes
+Salem,Independent House,South,Furnished,ABC Builders,No
+Trichy,Independent House,South,Semi-Furnished,SK Builders,No
+Trichy,Independent House,East,Unfurnished,SK Builders,Yes
+Madurai,Apartment,South,Furnished,RK Builders,No
+Chennai,Independent House,North,Furnished,RK Builders,Yes
+Salem,Villa,South,Semi-Furnished,Prime Homes,Yes
+Coimbatore,Villa,North,Unfurnished,RK Builders,Yes
+Salem,Apartment,North,Unfurnished,Prime Homes,Yes
+Madurai,Independent House,South,Furnished,ABC Builders,Yes
+Coimbatore,Villa,North,Semi-Furnished,RK Builders,No
+Salem,Villa,East,Unfurnished,Prime Homes,No
+Coimbatore,Villa,East,Unfurnished,SK Builders,Yes
+Chennai,Apartment,South,Furnished,ABC Builders,Yes
+Coimbatore,Villa,West,Unfurnished,ABC Builders,Yes
+Salem,Independent House,North,Furnished,RK Builders,No
+Coimbatore,Apartment,South,Unfurnished,Prime Homes,No
+Madurai,Independent House,North,Unfurnished,RK Builders,Yes
+Trichy,Villa,North,Semi-Furnished,ABC Builders,Yes
+Chennai,Villa,South,Furnished,Prime Homes,Yes
+Salem,Villa,North,Semi-Furnished,ABC Builders,No
+Chennai,Independent House,West,Furnished,RK Builders,Yes
+Salem,Independent House,West,Unfurnished,RK Builders,Yes
+Trichy,Villa,West,Unfurnished,Prime Homes,No
+Chennai,Apartment,South,Unfurnished,Prime Homes,Yes
+Chennai,Villa,North,Furnished,ABC Builders,Yes
+Chennai,Independent House,West,Furnished,ABC Builders,No
+Coimbatore,Independent House,North,Unfurnished,RK Builders,No
+Coimbatore,Independent House,North,Unfurnished,ABC Builders,No
+Trichy,Villa,West,Furnished,Prime Homes,No
+Coimbatore,Villa,North,Semi-Furnished,SK Builders,No
+Coimbatore,Villa,South,Semi-Furnished,RK Builders,No
+Trichy,Independent House,West,Semi-Furnished,SK Builders,No
+Chennai,Apartment,South,Semi-Furnished,ABC Builders,No
+Madurai,Villa,East,Furnished,ABC Builders,Yes
+Coimbatore,Apartment,West,Semi-Furnished,Prime Homes,No
+Salem,Independent House,North,Unfurnished,SK Builders,No
+Trichy,Apartment,West,Semi-Furnished,ABC Builders,No
+Trichy,Independent House,North,Unfurnished,RK Builders,Yes
+Chennai,Independent House,East,Unfurnished,RK Builders,Yes
+Trichy,Villa,East,Unfurnished,ABC Builders,Yes
+Salem,Apartment,North,Furnished,ABC Builders,No
+Salem,Apartment,South,Furnished,SK Builders,Yes
+Trichy,Villa,West,Semi-Furnished,SK Builders,No
+Trichy,Apartment,North,Unfurnished,Prime Homes,Yes
+Chennai,Villa,East,Semi-Furnished,RK Builders,No
+Chennai,Apartment,South,Unfurnished,ABC Builders,No
+Coimbatore,Villa,East,Unfurnished,SK Builders,Yes
+Salem,Apartment,North,Semi-Furnished,ABC Builders,No
+Madurai,Apartment,South,Semi-Furnished,SK Builders,No
+Chennai,Villa,North,Semi-Furnished,Prime Homes,No
+Madurai,Apartment,South,Unfurnished,RK Builders,Yes
+Coimbatore,Villa,North,Furnished,SK Builders,No
+Chennai,Villa,West,Furnished,Prime Homes,Yes
+Salem,Apartment,West,Unfurnished,ABC Builders,Yes
+Coimbatore,Villa,West,Semi-Furnished,RK Builders,Yes
+Coimbatore,Apartment,West,Furnished,ABC Builders,No
+Coimbatore,Independent House,West,Unfurnished,ABC Builders,Yes
+Trichy,Villa,West,Unfurnished,RK Builders,No
+Trichy,Apartment,East,Furnished,Prime Homes,Yes
+Trichy,Independent House,North,Semi-Furnished,RK Builders,No
+Chennai,Villa,South,Furnished,RK Builders,No
+Chennai,Villa,South,Unfurnished,RK Builders,No
+Salem,Independent House,North,Semi-Furnished,ABC Builders,No
+Trichy,Apartment,South,Unfurnished,ABC Builders,No
+Chennai,Villa,North,Semi-Furnished,ABC Builders,Yes
+Chennai,Apartment,East,Semi-Furnished,Prime Homes,Yes
+Trichy,Villa,East,Semi-Furnished,SK Builders,No
+Trichy,Apartment,East,Unfurnished,SK Builders,Yes
+Salem,Villa,East,Unfurnished,Prime Homes,No
+Trichy,Apartment,West,Semi-Furnished,SK Builders,Yes
+Salem,Apartment,North,Semi-Furnished,RK Builders,Yes
+Salem,Apartment,North,Semi-Furnished,RK Builders,Yes
+Salem,Apartment,West,Furnished,RK Builders,Yes
+Madurai,Apartment,East,Unfurnished,RK Builders,No
+Chennai,Apartment,North,Furnished,ABC Builders,No
+Trichy,Villa,North,Unfurnished,SK Builders,No
+Coimbatore,Independent House,North,Furnished,ABC Builders,Yes
+Madurai,Apartment,East,Semi-Furnished,Prime Homes,No
+Madurai,Villa,North,Furnished,ABC Builders,No
+Chennai,Apartment,North,Semi-Furnished,RK Builders,No
+Chennai,Apartment,North,Furnished,ABC Builders,Yes
+Salem,Independent House,North,Semi-Furnished,ABC Builders,Yes
+Coimbatore,Apartment,North,Furnished,SK Builders,Yes
+Chennai,Apartment,East,Unfurnished,ABC Builders,No
+Salem,Villa,North,Unfurnished,Prime Homes,No
+Madurai,Independent House,West,Semi-Furnished,RK Builders,No
+Chennai,Apartment,West,Unfurnished,RK Builders,Yes
+Trichy,Apartment,North,Unfurnished,ABC Builders,No
+Salem,Apartment,East,Semi-Furnished,ABC Builders,No
+Trichy,Villa,North,Unfurnished,ABC Builders,Yes
+Trichy,Villa,West,Unfurnished,Prime Homes,Yes

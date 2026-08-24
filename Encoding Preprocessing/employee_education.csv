@@ -1,0 +1,21 @@
+Employee_ID,Education_Level,Experience_Years,Performance_Rating,Salary
+1,High School,1,Average,25000
+2,Diploma,2,Average,30000
+3,Bachelor's,3,Good,40000
+4,Master's,5,Excellent,60000
+5,PhD,8,Excellent,90000
+6,Bachelor's,4,Good,45000
+7,Diploma,2,Average,32000
+8,Master's,6,Excellent,65000
+9,High School,1,Poor,24000
+10,PhD,10,Excellent,100000
+11,Bachelor's,5,Good,50000
+12,Diploma,3,Good,35000
+13,Master's,7,Excellent,70000
+14,High School,2,Average,27000
+15,PhD,12,Excellent,120000
+16,Bachelor's,4,Good,47000
+17,Diploma,1,Poor,28000
+18,Master's,8,Excellent,75000
+19,High School,3,Average,29000
+20,PhD,15,Excellent,150000

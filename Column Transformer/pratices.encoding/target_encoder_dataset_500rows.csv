@@ -1,0 +1,501 @@
+City,Property_Type,Area,Size_SqFt,Price_Lakhs
+Chennai,Apartment,East,1101,89
+Salem,Independent House,North,1985,87
+Chennai,Independent House,West,665,91
+Chennai,Apartment,South,1634,100
+Chennai,Independent House,South,2066,115
+Trichy,Villa,South,1519,89
+Madurai,Apartment,South,2029,81
+Madurai,Villa,South,1040,90
+Chennai,Apartment,West,798,87
+Madurai,Independent House,East,2252,87
+Coimbatore,Independent House,North,2488,105
+Chennai,Independent House,East,2298,117
+Trichy,Villa,South,2042,86
+Chennai,Independent House,South,2183,110
+Chennai,Apartment,North,1378,92
+Coimbatore,Independent House,East,933,89
+Madurai,Apartment,East,2037,85
+Chennai,Independent House,South,1693,104
+Salem,Villa,West,1152,91
+Trichy,Apartment,East,2326,68
+Salem,Apartment,East,1421,68
+Chennai,Apartment,East,1035,95
+Coimbatore,Villa,West,892,97
+Salem,Apartment,East,2129,80
+Coimbatore,Independent House,West,1341,91
+Salem,Independent House,West,786,67
+Chennai,Apartment,South,2222,107
+Coimbatore,Independent House,North,1388,94
+Trichy,Villa,East,1733,82
+Chennai,Independent House,East,2174,116
+Madurai,Apartment,East,1490,71
+Coimbatore,Apartment,East,1625,83
+Trichy,Apartment,East,2323,78
+Trichy,Independent House,South,913,69
+Salem,Independent House,North,1826,83
+Coimbatore,Apartment,North,1343,82
+Salem,Apartment,South,2398,82
+Chennai,Apartment,West,2271,98
+Trichy,Apartment,South,1951,71
+Trichy,Apartment,East,1680,70
+Coimbatore,Apartment,South,2060,89
+Coimbatore,Independent House,East,1497,97
+Coimbatore,Apartment,South,1060,76
+Madurai,Apartment,South,1805,76
+Chennai,Apartment,North,1068,86
+Chennai,Villa,North,1652,114
+Madurai,Independent House,West,1038,83
+Salem,Independent House,West,1097,77
+Coimbatore,Apartment,North,798,82
+Coimbatore,Villa,West,1441,106
+Chennai,Independent House,North,724,98
+Madurai,Apartment,South,992,67
+Trichy,Villa,South,1464,81
+Madurai,Villa,South,2390,99
+Coimbatore,Independent House,North,703,92
+Trichy,Apartment,North,2497,72
+Salem,Villa,West,1585,88
+Coimbatore,Apartment,South,1376,78
+Coimbatore,Villa,West,1184,102
+Trichy,Independent House,West,917,67
+Madurai,Apartment,North,1786,80
+Chennai,Independent House,East,717,92
+Trichy,Villa,South,716,80
+Chennai,Apartment,North,1818,94
+Salem,Villa,North,2423,103
+Salem,Independent House,North,1868,79
+Coimbatore,Independent House,East,1134,89
+Madurai,Apartment,East,1410,71
+Madurai,Villa,East,2139,97
+Chennai,Villa,North,750,110
+Salem,Independent House,East,871,73
+Chennai,Apartment,East,1183,88
+Coimbatore,Independent House,East,1852,103
+Trichy,Apartment,East,1958,65
+Salem,Villa,North,2422,95
+Trichy,Apartment,East,1177,65
+Salem,Independent House,East,1016,80
+Madurai,Independent House,West,1114,76
+Chennai,Independent House,West,2298,111
+Chennai,Apartment,East,2179,98
+Madurai,Apartment,West,1729,78
+Trichy,Apartment,North,754,54
+Trichy,Apartment,East,1792,70
+Salem,Villa,South,685,80
+Madurai,Apartment,East,1030,75
+Salem,Independent House,North,1324,81
+Coimbatore,Independent House,South,2495,102
+Salem,Apartment,West,650,58
+Madurai,Villa,South,1146,88
+Chennai,Villa,North,2358,125
+Salem,Apartment,West,1316,67
+Salem,Apartment,North,1951,72
+Coimbatore,Villa,East,2370,109
+Madurai,Villa,West,1991,102
+Madurai,Apartment,North,2396,82
+Salem,Independent House,East,678,67
+Trichy,Villa,East,2092,90
+Coimbatore,Independent House,North,1388,97
+Salem,Villa,North,2051,96
+Chennai,Independent House,South,1345,104
+Chennai,Independent House,East,1876,108
+Chennai,Independent House,East,1638,105
+Coimbatore,Villa,West,2027,109
+Trichy,Apartment,South,1461,69
+Coimbatore,Independent House,South,1860,102
+Madurai,Villa,North,1222,91
+Salem,Villa,East,1552,92
+Coimbatore,Independent House,South,1646,98
+Salem,Independent House,North,1181,79
+Trichy,Villa,North,2276,90
+Madurai,Apartment,South,901,64
+Chennai,Apartment,West,1851,94
+Coimbatore,Villa,South,2071,111
+Coimbatore,Villa,South,902,104
+Chennai,Apartment,West,1048,87
+Trichy,Villa,North,1741,85
+Chennai,Villa,South,2241,124
+Trichy,Independent House,East,2146,83
+Trichy,Independent House,West,2301,86
+Coimbatore,Apartment,West,1521,84
+Salem,Independent House,East,2168,89
+Coimbatore,Independent House,South,1162,93
+Chennai,Independent House,East,1080,99
+Madurai,Villa,North,883,85
+Salem,Villa,South,2046,93
+Chennai,Villa,West,1277,115
+Coimbatore,Villa,North,1023,101
+Coimbatore,Independent House,North,2354,107
+Coimbatore,Villa,North,1320,102
+Coimbatore,Villa,South,1599,103
+Madurai,Villa,West,659,87
+Madurai,Independent House,West,2083,87
+Coimbatore,Apartment,North,2457,95
+Trichy,Independent House,North,771,72
+Coimbatore,Apartment,West,972,74
+Madurai,Villa,East,1033,92
+Madurai,Villa,West,1169,92
+Madurai,Apartment,West,639,69
+Chennai,Villa,South,1931,115
+Chennai,Apartment,South,1008,85
+Trichy,Apartment,South,858,60
+Chennai,Independent House,South,1552,104
+Madurai,Apartment,North,2192,78
+Madurai,Apartment,North,1238,76
+Coimbatore,Villa,South,755,101
+Salem,Apartment,East,2341,83
+Trichy,Apartment,North,1311,66
+Coimbatore,Independent House,East,741,90
+Madurai,Apartment,West,2284,84
+Chennai,Villa,East,1901,121
+Salem,Villa,South,2102,99
+Madurai,Independent House,West,1552,86
+Trichy,Villa,East,2344,91
+Chennai,Villa,West,1099,112
+Trichy,Independent House,West,1288,67
+Coimbatore,Villa,South,1598,103
+Madurai,Villa,East,1172,95
+Madurai,Independent House,North,1658,84
+Chennai,Apartment,West,1600,99
+Salem,Independent House,West,1922,86
+Coimbatore,Apartment,North,1202,80
+Coimbatore,Independent House,South,1227,97
+Trichy,Villa,West,1733,90
+Madurai,Villa,East,1320,95
+Madurai,Villa,East,1072,86
+Salem,Villa,North,2121,99
+Salem,Apartment,South,2112,78
+Madurai,Independent House,East,805,76
+Madurai,Apartment,East,967,68
+Chennai,Independent House,South,1161,96
+Chennai,Independent House,East,2028,107
+Coimbatore,Apartment,North,1775,86
+Coimbatore,Villa,West,1297,99
+Chennai,Villa,West,833,104
+Coimbatore,Villa,North,1781,112
+Chennai,Apartment,South,2261,106
+Madurai,Apartment,South,842,71
+Coimbatore,Independent House,South,2188,104
+Coimbatore,Villa,West,1208,106
+Coimbatore,Villa,North,1848,104
+Salem,Independent House,South,1141,81
+Chennai,Apartment,South,955,92
+Chennai,Apartment,North,1436,96
+Trichy,Villa,East,666,74
+Madurai,Independent House,East,2039,92
+Chennai,Independent House,South,2492,113
+Trichy,Independent House,South,1470,70
+Trichy,Apartment,South,2460,73
+Salem,Apartment,North,939,63
+Trichy,Independent House,East,1499,70
+Coimbatore,Independent House,East,2033,101
+Madurai,Independent House,West,1496,80
+Trichy,Apartment,West,2104,71
+Trichy,Villa,North,787,75
+Trichy,Independent House,North,2166,86
+Madurai,Independent House,North,2162,88
+Coimbatore,Independent House,West,2476,103
+Salem,Independent House,West,1900,86
+Chennai,Villa,East,1436,114
+Madurai,Independent House,North,2356,90
+Madurai,Villa,West,1190,96
+Coimbatore,Independent House,North,1531,91
+Madurai,Villa,East,837,89
+Trichy,Apartment,West,1446,59
+Salem,Independent House,East,1875,85
+Coimbatore,Apartment,South,1146,84
+Salem,Villa,West,2403,101
+Chennai,Apartment,South,2053,97
+Madurai,Independent House,North,1731,88
+Chennai,Apartment,North,1545,91
+Salem,Villa,East,1642,90
+Coimbatore,Villa,West,1099,102
+Trichy,Apartment,West,990,63
+Trichy,Independent House,South,2369,79
+Madurai,Villa,East,2213,105
+Madurai,Apartment,East,2086,79
+Trichy,Independent House,West,2372,80
+Coimbatore,Independent House,West,1306,93
+Trichy,Independent House,West,1532,75
+Salem,Independent House,South,1771,83
+Salem,Villa,North,1251,89
+Coimbatore,Villa,South,1614,101
+Salem,Independent House,East,2381,84
+Coimbatore,Apartment,West,631,73
+Coimbatore,Independent House,South,753,89
+Madurai,Villa,West,1930,95
+Madurai,Independent House,West,1248,87
+Coimbatore,Independent House,North,1864,94
+Salem,Independent House,East,1065,71
+Coimbatore,Apartment,North,1508,82
+Madurai,Apartment,North,1264,67
+Madurai,Villa,East,1482,91
+Salem,Independent House,West,1759,87
+Salem,Apartment,South,761,66
+Coimbatore,Independent House,South,1619,100
+Salem,Apartment,West,1906,73
+Coimbatore,Villa,North,2440,116
+Madurai,Independent House,South,751,79
+Madurai,Independent House,East,1908,90
+Madurai,Villa,East,1007,91
+Coimbatore,Apartment,South,1381,87
+Madurai,Independent House,East,2032,89
+Chennai,Independent House,West,1162,96
+Trichy,Independent House,North,2464,88
+Coimbatore,Villa,South,1843,108
+Salem,Independent House,South,1871,82
+Salem,Independent House,North,2450,94
+Chennai,Villa,West,668,110
+Madurai,Independent House,South,784,76
+Madurai,Independent House,West,959,77
+Salem,Independent House,East,1687,84
+Madurai,Apartment,East,2471,86
+Madurai,Independent House,East,2247,88
+Coimbatore,Apartment,South,2144,89
+Coimbatore,Independent House,East,784,88
+Chennai,Villa,North,1531,115
+Madurai,Independent House,West,2284,97
+Madurai,Apartment,South,1565,70
+Trichy,Independent House,East,2474,88
+Salem,Independent House,North,1901,86
+Madurai,Independent House,West,838,75
+Chennai,Apartment,East,1608,92
+Chennai,Apartment,South,1395,95
+Madurai,Independent House,West,1802,85
+Coimbatore,Independent House,North,2307,105
+Trichy,Villa,East,667,76
+Salem,Villa,West,1083,85
+Chennai,Independent House,East,1715,112
+Madurai,Apartment,West,1165,69
+Chennai,Villa,North,1957,117
+Trichy,Apartment,North,2211,72
+Salem,Apartment,South,740,65
+Salem,Independent House,South,2265,85
+Madurai,Apartment,North,1167,68
+Salem,Independent House,East,2235,84
+Chennai,Independent House,North,869,93
+Madurai,Apartment,East,632,63
+Madurai,Apartment,South,2119,82
+Trichy,Apartment,North,1575,67
+Madurai,Independent House,North,1525,88
+Salem,Independent House,North,2089,90
+Trichy,Villa,West,1917,84
+Chennai,Villa,West,1473,119
+Chennai,Villa,West,750,103
+Madurai,Independent House,South,734,74
+Madurai,Independent House,East,1380,87
+Trichy,Villa,West,1635,90
+Coimbatore,Apartment,North,2346,98
+Trichy,Independent House,South,1480,76
+Salem,Villa,East,2294,99
+Coimbatore,Villa,North,1240,103
+Madurai,Independent House,East,1366,80
+Coimbatore,Apartment,North,2303,89
+Chennai,Villa,North,2124,121
+Salem,Independent House,North,1801,86
+Trichy,Villa,North,1441,84
+Coimbatore,Independent House,North,1189,95
+Madurai,Villa,North,1783,100
+Salem,Apartment,West,1059,61
+Madurai,Independent House,East,835,77
+Trichy,Apartment,West,2330,76
+Trichy,Independent House,North,1847,83
+Madurai,Apartment,South,1159,70
+Madurai,Villa,North,971,86
+Trichy,Independent House,West,742,64
+Chennai,Apartment,South,1370,94
+Coimbatore,Villa,South,1357,102
+Madurai,Independent House,North,2409,89
+Salem,Apartment,North,1980,70
+Madurai,Villa,West,1594,99
+Coimbatore,Villa,East,1041,103
+Chennai,Villa,West,827,107
+Trichy,Villa,East,693,74
+Coimbatore,Independent House,North,615,84
+Madurai,Apartment,South,2165,80
+Madurai,Villa,North,615,88
+Coimbatore,Apartment,South,1378,86
+Salem,Independent House,East,747,73
+Chennai,Villa,North,1541,111
+Madurai,Independent House,West,1774,88
+Coimbatore,Villa,North,1429,99
+Madurai,Apartment,West,2303,83
+Chennai,Villa,North,1098,111
+Trichy,Villa,North,1410,83
+Madurai,Apartment,East,2195,78
+Chennai,Independent House,North,1686,109
+Salem,Villa,East,2089,100
+Salem,Apartment,North,899,62
+Salem,Apartment,South,2156,81
+Chennai,Apartment,West,1550,99
+Trichy,Villa,East,2369,98
+Madurai,Apartment,West,739,69
+Coimbatore,Independent House,East,2230,101
+Trichy,Apartment,East,1639,62
+Madurai,Villa,West,677,81
+Madurai,Villa,North,1920,95
+Trichy,Independent House,West,1547,79
+Trichy,Independent House,North,1521,79
+Salem,Villa,West,1626,88
+Chennai,Villa,North,2260,122
+Chennai,Independent House,South,680,94
+Coimbatore,Villa,South,1345,103
+Madurai,Villa,West,2186,101
+Trichy,Apartment,East,734,57
+Chennai,Independent House,West,1181,100
+Trichy,Apartment,East,766,61
+Salem,Villa,East,1943,99
+Coimbatore,Apartment,North,1234,85
+Coimbatore,Independent House,East,2265,99
+Trichy,Apartment,West,1641,66
+Chennai,Villa,East,969,107
+Madurai,Villa,South,1063,87
+Salem,Apartment,East,2329,74
+Trichy,Independent House,North,1955,79
+Trichy,Apartment,West,915,56
+Salem,Independent House,South,2076,87
+Chennai,Villa,East,1985,117
+Coimbatore,Independent House,East,2140,103
+Salem,Independent House,South,1233,79
+Salem,Villa,West,1545,89
+Coimbatore,Independent House,West,931,87
+Trichy,Apartment,East,706,62
+Coimbatore,Villa,North,2056,113
+Chennai,Villa,North,2162,118
+Madurai,Villa,South,2301,104
+Chennai,Apartment,West,2411,104
+Chennai,Villa,North,1411,117
+Madurai,Apartment,West,767,67
+Salem,Apartment,East,802,68
+Madurai,Apartment,South,678,65
+Coimbatore,Independent House,South,2154,103
+Coimbatore,Independent House,North,2455,100
+Chennai,Villa,South,2310,120
+Trichy,Independent House,West,827,67
+Salem,Villa,North,697,79
+Coimbatore,Independent House,West,728,83
+Coimbatore,Independent House,North,1894,101
+Trichy,Apartment,South,1196,62
+Chennai,Independent House,East,1092,104
+Coimbatore,Apartment,North,1672,86
+Chennai,Independent House,North,1399,105
+Chennai,Independent House,West,1364,102
+Chennai,Villa,North,1306,111
+Chennai,Independent House,East,873,93
+Madurai,Independent House,East,2266,97
+Salem,Independent House,West,2024,87
+Salem,Apartment,North,2066,77
+Chennai,Villa,South,689,104
+Chennai,Villa,East,1655,117
+Trichy,Villa,East,674,81
+Salem,Villa,East,2365,93
+Madurai,Villa,North,2237,102
+Coimbatore,Villa,West,2432,115
+Madurai,Apartment,West,2017,82
+Madurai,Independent House,East,2240,88
+Coimbatore,Apartment,West,1833,85
+Trichy,Villa,East,810,74
+Madurai,Independent House,East,1227,84
+Trichy,Independent House,West,941,71
+Madurai,Villa,North,2088,100
+Trichy,Villa,East,1909,84
+Chennai,Independent House,West,1344,106
+Salem,Apartment,South,2338,82
+Coimbatore,Apartment,South,737,75
+Madurai,Villa,West,1761,92
+Trichy,Apartment,West,1359,63
+Coimbatore,Apartment,South,1684,86
+Coimbatore,Villa,East,1111,97
+Chennai,Independent House,South,1622,109
+Coimbatore,Independent House,North,1136,90
+Coimbatore,Apartment,East,2021,92
+Salem,Apartment,South,2346,74
+Coimbatore,Apartment,West,779,82
+Madurai,Independent House,East,2053,86
+Trichy,Independent House,East,2425,83
+Salem,Independent House,South,2225,87
+Trichy,Apartment,North,1011,57
+Salem,Villa,North,1339,91
+Trichy,Villa,West,2245,95
+Salem,Independent House,North,734,71
+Coimbatore,Independent House,West,1676,97
+Coimbatore,Independent House,North,856,88
+Chennai,Villa,West,1992,122
+Madurai,Apartment,South,2172,78
+Coimbatore,Independent House,North,2302,99
+Trichy,Apartment,East,937,56
+Madurai,Independent House,South,1308,86
+Madurai,Apartment,East,1002,75
+Trichy,Villa,South,1880,87
+Trichy,Independent House,North,1629,81
+Salem,Independent House,South,950,79
+Trichy,Independent House,East,2325,87
+Chennai,Apartment,North,693,91
+Trichy,Villa,South,2170,95
+Coimbatore,Independent House,North,1619,101
+Trichy,Villa,East,1589,83
+Coimbatore,Villa,West,749,92
+Salem,Villa,West,1591,92
+Salem,Villa,South,1240,87
+Madurai,Villa,South,2157,101
+Trichy,Independent House,North,1253,70
+Coimbatore,Apartment,East,1520,83
+Salem,Apartment,North,1194,67
+Trichy,Villa,South,2372,90
+Madurai,Independent House,East,988,76
+Coimbatore,Independent House,West,1621,95
+Coimbatore,Apartment,North,1405,87
+Coimbatore,Apartment,South,1794,87
+Chennai,Apartment,East,1613,100
+Coimbatore,Villa,North,2335,109
+Coimbatore,Apartment,East,2089,90
+Coimbatore,Villa,North,1420,99
+Trichy,Independent House,South,1342,76
+Madurai,Apartment,West,1632,78
+Trichy,Villa,North,863,74
+Coimbatore,Villa,East,1742,107
+Salem,Apartment,West,1624,66
+Chennai,Apartment,South,2061,100
+Coimbatore,Independent House,West,905,93
+Trichy,Apartment,East,1855,68
+Salem,Villa,East,1815,93
+Trichy,Independent House,West,2051,84
+Madurai,Villa,North,1354,93
+Chennai,Villa,East,2231,127
+Chennai,Independent House,West,1143,106
+Trichy,Independent House,South,2077,75
+Trichy,Villa,South,1673,91
+Trichy,Villa,South,2282,97
+Salem,Apartment,North,990,59
+Coimbatore,Villa,West,910,100
+Salem,Villa,West,2387,93
+Salem,Independent House,South,1748,82
+Coimbatore,Independent House,West,1242,89
+Coimbatore,Independent House,East,1718,97
+Madurai,Independent House,West,993,77
+Madurai,Independent House,East,1060,79
+Madurai,Independent House,South,2013,92
+Madurai,Villa,East,1747,96
+Madurai,Apartment,West,2434,85
+Madurai,Apartment,East,686,65
+Chennai,Villa,West,1943,118
+Coimbatore,Apartment,South,2295,95
+Madurai,Independent House,East,881,74
+Trichy,Independent House,South,1096,65
+Trichy,Apartment,South,707,53
+Coimbatore,Villa,West,805,103
+Salem,Apartment,South,1433,74
+Coimbatore,Villa,South,2148,110
+Madurai,Villa,North,2459,100
+Trichy,Apartment,North,2470,71
+Coimbatore,Apartment,North,2312,94
+Coimbatore,Apartment,East,2395,88
+Chennai,Villa,North,1286,111
+Coimbatore,Independent House,West,2421,101
+Trichy,Villa,East,994,75
+Madurai,Apartment,West,1927,78
+Salem,Apartment,East,2219,76
+Trichy,Independent House,South,959,73
+Coimbatore,Villa,East,777,98
+Chennai,Apartment,South,1577,95
